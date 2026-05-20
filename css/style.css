@@ -1,0 +1,12 @@
+
+body {
+    font-family: 'Inter', sans-serif; /* Texto normal */
+    background-color: #0a0c10;
+
+}
+
+h2, label {
+    font-family: 'Rajdhani', sans-serif; /* Títulos imponentes */
+    text-transform: uppercase;
+    letter-spacing: 3px;
+}
